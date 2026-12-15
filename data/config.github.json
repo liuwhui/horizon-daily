@@ -126,6 +126,110 @@
         "category": "oil",
         "profile": "finance-news",
         "max_items": 5
+      },
+      {
+        "name": "华尔街见闻 · 公开 RSS",
+        "url": "https://dedicated.wallstreetcn.com/rss.xml",
+        "enabled": true,
+        "category": "financial-news",
+        "profile": "finance-news",
+        "max_items": 5
+      },
+      {
+        "name": "财联社 · Google News 域名订阅",
+        "url": "https://news.google.com/rss/search?q=site%3Acls.cn%20when%3A1d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+        "enabled": true,
+        "category": "financial-news",
+        "profile": "finance-news",
+        "max_items": 5
+      },
+      {
+        "name": "Reuters · Google News 域名订阅",
+        "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20(markets%20OR%20stocks%20OR%20economy%20OR%20finance%20OR%20currencies%20OR%20crypto)%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+        "enabled": true,
+        "category": "financial-news",
+        "profile": "finance-news",
+        "max_items": 5
+      },
+      {
+        "name": "Bloomberg Markets · 公开 RSS",
+        "url": "https://www.bloomberg.com/feeds/markets/news.rss",
+        "enabled": true,
+        "category": "financial-news",
+        "profile": "finance-news",
+        "max_items": 5
+      },
+      {
+        "name": "The Wall Street Journal Markets · 公开 RSS",
+        "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
+        "enabled": true,
+        "category": "financial-news",
+        "profile": "finance-news",
+        "max_items": 5
+      },
+      {
+        "name": "日股 · Google News",
+        "url": "https://news.google.com/rss/search?q=Japan%20stocks%20OR%20Nikkei%20OR%20TOPIX%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+        "enabled": true,
+        "category": "jp-share",
+        "profile": "finance-news",
+        "max_items": 5
+      },
+      {
+        "name": "巴西股市 · Google News",
+        "url": "https://news.google.com/rss/search?q=Brazil%20stocks%20OR%20Bovespa%20OR%20Ibovespa%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+        "enabled": true,
+        "category": "br-share",
+        "profile": "finance-news",
+        "max_items": 5
+      },
+      {
+        "name": "印度股市 · Google News",
+        "url": "https://news.google.com/rss/search?q=India%20stocks%20OR%20Nifty%20OR%20Sensex%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+        "enabled": true,
+        "category": "in-share",
+        "profile": "finance-news",
+        "max_items": 5
+      },
+      {
+        "name": "越南股市 · Google News",
+        "url": "https://news.google.com/rss/search?q=%22Vietnam%20stocks%22%20OR%20%22Vietnam%20stock%20market%22%20OR%20%22VN-Index%22%20OR%20%22VN%20Index%22%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+        "enabled": true,
+        "category": "vn-share",
+        "profile": "finance-news",
+        "max_items": 5
+      },
+      {
+        "name": "欧洲股市 · Google News",
+        "url": "https://news.google.com/rss/search?q=%22European%20stocks%22%20OR%20%22STOXX%20600%22%20OR%20%22Euro%20STOXX%22%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+        "enabled": true,
+        "category": "eu-share",
+        "profile": "finance-news",
+        "max_items": 5
+      },
+      {
+        "name": "法国股市 · Google News",
+        "url": "https://news.google.com/rss/search?q=%22France%20stocks%22%20OR%20%22French%20stocks%22%20OR%20%22CAC%2040%22%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+        "enabled": true,
+        "category": "fr-share",
+        "profile": "finance-news",
+        "max_items": 5
+      },
+      {
+        "name": "德国股市 · Google News",
+        "url": "https://news.google.com/rss/search?q=%22Germany%20stocks%22%20OR%20%22German%20stocks%22%20OR%20%22DAX%20index%22%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+        "enabled": true,
+        "category": "de-share",
+        "profile": "finance-news",
+        "max_items": 5
+      },
+      {
+        "name": "加密货币 · Google News",
+        "url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20Ethereum%20OR%20cryptocurrency%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+        "enabled": true,
+        "category": "crypto",
+        "profile": "finance-news",
+        "max_items": 5
       }
     ]
   },
@@ -133,7 +237,7 @@
     "time_window_hours": 24
   },
   "digest": {
-    "max_items": 16,
+    "max_items": 28,
     "category_groups": {
       "equities": {
         "limit": 6,
@@ -161,6 +265,69 @@
         "limit": 3,
         "categories": [
           "ai"
+        ]
+      },
+      "japan": {
+        "name": "日股",
+        "limit": 2,
+        "categories": [
+          "jp-share"
+        ]
+      },
+      "brazil": {
+        "name": "巴西股市",
+        "limit": 1,
+        "categories": [
+          "br-share"
+        ]
+      },
+      "india": {
+        "name": "印度股市",
+        "limit": 1,
+        "categories": [
+          "in-share"
+        ]
+      },
+      "vietnam": {
+        "name": "越南股市",
+        "limit": 1,
+        "categories": [
+          "vn-share"
+        ]
+      },
+      "europe": {
+        "name": "欧洲股市",
+        "limit": 1,
+        "categories": [
+          "eu-share"
+        ]
+      },
+      "france": {
+        "name": "法国股市",
+        "limit": 1,
+        "categories": [
+          "fr-share"
+        ]
+      },
+      "germany": {
+        "name": "德国股市",
+        "limit": 1,
+        "categories": [
+          "de-share"
+        ]
+      },
+      "crypto": {
+        "name": "加密货币",
+        "limit": 2,
+        "categories": [
+          "crypto"
+        ]
+      },
+      "financial_news": {
+        "name": "财经媒体",
+        "limit": 3,
+        "categories": [
+          "financial-news"
         ]
       }
     },
