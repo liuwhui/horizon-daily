@@ -1,9 +1,7 @@
 name: Horizon Daily Digest
 
 on:
-  schedule:
-    # 23:00 UTC = 07:00 Asia/Shanghai on the following day.
-    - cron: '0 23 * * *'
+  # Automatic daily execution moved to the W520 systemd timer.
   workflow_dispatch:
 
 concurrency:
